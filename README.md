@@ -29,6 +29,18 @@ The red line runs about 1.3 km from the middle of Draycote Water north to the ma
 - From about 450 m the line crosses a gentle plateau at 108 to 112 m, with a small dip near 800 m.
 - The last 400 m rises steadily to about 117 m at the main road, giving about 29 m of climb overall.
 
+### Height profile: my running route
+I also traced a loop I run regularly, about 3.5 km, to see how much climbing it really has.
+
+![Running route traced on the relief map](images/running-route-map.png)
+
+![Ground height profile around the running route](images/running-route-profile.png)
+
+- The route stays between about 97 m and 113 m, so roughly 16 m between its lowest and highest points.
+- The main climb comes in the first 800 m, up to about 111 m, followed by rolling ground between 106 m and 110 m.
+- The sharp spike near 1,870 m lines up with where the loop crosses the old railway line, so it is a bridge or embankment in the ground model, not a real hill.
+- From about 2,000 m the route drops to its lowest point, around 97 m, then rises gently over the last 1.5 km.
+
 ## Key findings
 - The tile covers about 74 m to 131 m above sea level, roughly 57 m of relief across 5 km.
 - Draycote Water shows up as a perfectly flat area with no contours, because LiDAR records the water surface as level ground.
@@ -55,7 +67,8 @@ The red line runs about 1.3 km from the middle of Draycote Water north to the ma
 | File | What it is |
 |---|---|
 | `images/` | Map, contour and profile exports |
-| `qgis/Draycote_Centre_to_Main_Road_Elevation_Profile.qgz` | QGIS project file. The LiDAR tile is not included: download SP47se from the Defra portal and repoint the layer |
+| `qgis/Draycote_Centre_to_Main_Road_Elevation_Profile.qgz` | QGIS project for the Draycote profile. The LiDAR tile is not included: download SP47se from the Defra portal and repoint the layer |
+| `qgis/Running_Route_Elevation_Profile.qgz` | QGIS project for the running route profile (its hillshade and contour layers need regenerating from the tile) |
 
 ## Tools
 QGIS · GDAL · Profile Tool plugin · Environment Agency LiDAR
